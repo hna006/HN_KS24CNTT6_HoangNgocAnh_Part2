@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    margin: 10px;
+}
+.container-header{
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.font-li{
+    color:#000000;
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Heebo';
+}
+.container-main1{
+    display: flex;
+}
+.container-main1-1{
+   padding: 100px;
+}
+.container-main1-1-button{
+    padding: 5px;
+    background-color: #FF6464;
+    border-color: #FF6464;
+    color: aliceblue;
+}
+.main2{
+    background-color: #EDF7FA;
+    padding: 40px;
+}
+.header-main2-1{
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+}
+.header-main2-1-a{
+    color: #00A8CC;
+    text-decoration: none;
+}
+.container-main2-1-2{
+    display: flex;
+}
+.main2-1{
+    margin: 45px;
+    background-color:#FFFFFF!important;
+}
+.main2-2{
+
+    margin: 45px;
+    background-color:#FFFFFF!important;
+}
+.container-main3-1{
+    display: flex;
+    justify-content: space-between;
+}
+.button-main3{
+    background-color: #142850;
+    border-radius: 16px;
+    color: #FFFFFF;
+    padding: 5px;
+}
+.main3-p{
+    color: #8695A4;
+    font-size: 20px;
+}
+.footer-main{
+     text-align: center;
+}
+
